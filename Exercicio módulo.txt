@@ -1,0 +1,12 @@
+A programação procedural é um paradigma em que o programa é estruturado em procedimentos ou funções que executam tarefas de forma sequencial, focando no passo a passo de como resolver um problema. Já a programação orientada a objetos organiza o código em torno de objetos, que são entidades que possuem atributos e comportamentos, de modo que o foco não está apenas em como fazer, mas em quem realiza a ação. Enquanto a programação procedural trabalha principalmente com dados e funções separados, a orientada a objetos integra dados e métodos em um mesmo bloco, permitindo conceitos como herança, encapsulamento e polimorfismo.
+
+Algoritimo de acordar
+
+1.Escutar o despertador
+2.Abrir os olhos
+3.Desligar o despertador
+4.sentar-se na beira da cama
+5.ficar em pé
+6.Caminhar até a porta do banheiro
+7.abrir a porta do banheiro
+...
